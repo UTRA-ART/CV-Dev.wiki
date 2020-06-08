@@ -45,6 +45,14 @@ You can verify the installation by running
 python -c "import scipy; print(scipy.__version__)"
 ```
 
+### Install Matplotlib
+Matplotlib is a library for creating data visualizations in Python.
+
+Install [Matplotlib]() by running
+```
+conda install -c conda-forge matplotlib
+```
+
 ### Install PyTorch
 Install PyTorch 1.5 by running 
 ```
