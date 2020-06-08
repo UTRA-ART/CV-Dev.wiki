@@ -4,15 +4,58 @@ Welcome to the Computer Vision and Machine Learning Wiki.
 If you're just getting started, we suggest setting up your environment and then completing the guided tutorials below.
 
 ## Setting up your Environment
-We use PyTorch for Python 3.7 to develop our models and OpenCV for image processing.
+This project uses [PyTorch]() 1.5 with [Python]() 3.7 for model development and [OpenCV]() 2.4.0 for image processing.
 
-### Installing Python 3.7
-Download and install Python 3.7 via [Anaconda](https://www.anaconda.com/products/individual). You can verify the installation was succesfull by running `-conda V` in a shell.
+Even if you are comfortable setting up the environment yourself, we **strongly suggested using a package manager such as [Anaconda](https://www.anaconda.com/products/individual)** since it supports multiple environments simultaneously.
+
+### Install Anaconda
+Anaconda is a package manager that is ubiquitous for data science.
+
+Download and install Anaconda for Python 3.7, and create a new development environment called `utra-art-cv` using
 ```
-conda 3.7.0
+conda create --name utra-art-cv
+```
+_If you are on Windows, you will need to be on an Anaconda shell._
+
+Activate the new environment by running
+```
+conda activate utra-art-cv
+```
+_When developing for this project, you should always ensure that your environment to this environment, and run the above command if not._
+
+### Install NumPy and SciPy
+NumPy (a portmanteau of the words "numerical" and "Python") and is a numerical computational library for Python.
+
+Install [NumPy](https://numpy.org/) 1.18.0 by running
+```
+conda install numpy==1.18.0
+```
+You can verify the installation by running
+```
+python -c "import numpy; print(numpy.__version__)"
+```
+SciPy (a portmanteau of the words "scientific" and "Python") expands on NumPy with numerical algorithms commonly used in practical sciences and engineering.
+
+Install [SciPy](https://scipy.org/) 1.18.0 by running
+```
+conda install scipy
+```
+You can verify the installation by running
+```
+python -c "import scipy; print(scipy.__version__)"
 ```
 
-To do.
+### Install PyTorch
+Install PyTorch 1.5 by running 
+```
+conda install pytorch torchvision cudatoolkit=10.2 -c pytorch
+```
+on Windows and Linux, or
+```
+conda install pytorch torchvision -c pytorch
+```
+on MacOs.
+
 
 ## Guided Tutorials
 These tutorials are aimed at anyone new to the fields of Computer Vision and/or Machine Learning. We only cover the basics, but if you're interested, we've also provided links where you can learn more.
