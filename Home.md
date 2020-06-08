@@ -4,12 +4,12 @@ Welcome to the Computer Vision and Machine Learning Wiki.
 If you're just getting started, we suggest setting up your environment and then completing the guided tutorials below.
 
 ## Setting up your Environment
-This project uses [PyTorch]() 1.5 with [Python]() 3.7 for model development and [OpenCV]() 2.4.0 for image processing.
+This project uses [PyTorch](https://pytorch.org/) 1.5 with [Python](https://www.python.org/) 3.7 for model development and [OpenCV](https://opencv.org/) 2.4.0 for image processing.
 
 Even if you are comfortable setting up the environment yourself, we **strongly suggested using a package manager such as [Anaconda](https://www.anaconda.com/products/individual)** since it supports multiple environments simultaneously.
 
 ### Install Anaconda
-Anaconda is a package manager that is ubiquitous for data science.
+Anaconda is a package manager that is ubiquitous in data science.
 
 Download and install Anaconda for Python 3.7, and create a new development environment called `utra-art-cv` using
 ```
