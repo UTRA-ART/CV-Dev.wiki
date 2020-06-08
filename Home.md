@@ -54,16 +54,11 @@ conda install -c conda-forge matplotlib
 ```
 
 ### Install PyTorch
-Install PyTorch 1.5 by running 
-```
-conda install pytorch torchvision cudatoolkit=10.2 -c pytorch
-```
-on Windows and Linux, or
-```
-conda install pytorch torchvision -c pytorch
-```
-on MacOs.
+PyTorch is a machine learning library for Python.
 
+Install PyTorch 1.5 by running the command given [here](https://pytorch.org/get-started/locally/). Select "Conda" for the package, "Python" for the language, and "None" for CUDA.
+
+_If your system has an [NVidia CUDA Enabled GPU](https://developer.nvidia.com/cuda-gpus#compute), training can be accelerated using CUDA, in which case you should select version 10.1._ 
 
 ## Guided Tutorials
 These tutorials are aimed at anyone new to the fields of Computer Vision and/or Machine Learning. We only cover the basics, but if you're interested, we've also provided links where you can learn more.
