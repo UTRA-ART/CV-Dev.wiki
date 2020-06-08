@@ -21,7 +21,7 @@ Activate the new environment by running
 ```
 conda activate utra-art-cv
 ```
-_When developing for this project, you should always ensure that your environment to this environment, and run the above command if not._
+_When developing for this project, you should always ensure that your environment is set to_ `utra_art_cv`_, and run the above command if not._
 
 ### Install NumPy and SciPy
 NumPy (a portmanteau of the words "numerical" and "Python") and is a numerical computational library for Python.
