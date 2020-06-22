@@ -1,4 +1,4 @@
-Welcome to the Computer Vision and Machine Learning Wiki.
+Welcome to the Computer Vision and Machine Learning Wiki. Please direct any questions, comments and/or issues to the author, [Chandra Gummlauru](https://github.com/chandra-gummaluru).
 
 # Getting Started
 If you're just getting started, we suggest setting up your environment and then completing the guided tutorials below.
@@ -19,7 +19,7 @@ _When installing packages and/or developing for this project, you should always 
 Install the following libraries:
 | Library    | Version | Install Command (via Anaonda)
 |------------|---------|--------------------------------------------------|
-| [NumPy](https://numpy.org/)        | 1.18.0  | `conda install numpy==1.18.0` |
+| [NumPy](https://numpy.org/)        | 1.18.5  | `conda install numpy==1.18.5` |
 | [SciPy](https://scipy.org/)        | 1.5.0   | `conda install scipy==1.5.0`  |
 | [Matplotlib](https://opencv.org/) | 3.2.2   | `conda install -c conda-forge matplotlib==3.2.2` |
 | [OpenCV](https://opencv.org/)      | 4.3.0   | `conda install -c conda-forge opencv==4.3.0` |
@@ -33,7 +33,7 @@ python -c "import numpy;import scipy;import matplotlib;import cv2;import torch;p
 ```
 You should see the following output:
 ```
-NumPy v1.18.0
+NumPy v1.18.5
 SciPy v1.5.0
 Matplotlib v3.2.2
 OpenCV v4.3.0
