@@ -21,7 +21,7 @@ Install the following libraries:
 |------------|---------|--------------------------------------------------|
 | [NumPy](https://numpy.org/)        | 1.18.0  | `conda install numpy==1.18.0` |
 | [SciPy](https://scipy.org/)        | 1.5.0   | `conda install scipy==1.5.0`  |
-| [Matplotlib](https://opencv.org/)) | 3.2.2   | `conda install -c conda-forge matplotlib==3.2.2` |
+| [Matplotlib](https://opencv.org/) | 3.2.2   | `conda install -c conda-forge matplotlib==3.2.2` |
 | [OpenCV](https://opencv.org/)      | 4.3.0   | `conda install -c conda-forge opencv==4.3.0` |
 | [PyTorch](https://pytorch.org)     | 1.5.0   | see [here](https://pytorch.org/get-started/locally/)<sup>1</sup>. |
 
