@@ -43,7 +43,7 @@ Pytorch v1.5.0
 ## Guided Tutorials
 These tutorials are aimed at anyone new to the fields of Computer Vision and/or Machine Learning. We only cover the basics, but if you're interested, we've also provided links where you can learn more.
 
-It is highly recommended that these tutorials are completed in order, and before starting, you should make sure that you are comfortable with basic linear algebra and vector calculus.
+It is highly recommended that these tutorials are completed in order, and before starting, you should make sure that you are comfortable with basic linear algebra and vector calculus<sup>2</sup>.
 
 1. [The Theory of Machine Learning](https://htmlpreview.github.io/?https://github.com/UTRA-ART/ML-Base-Model/blob/master/tutorials/introML1.html): common terminology, and mathematical theory.
 
@@ -53,3 +53,4 @@ It is highly recommended that these tutorials are completed in order, and before
 
 4. [Convolutional Neural Networks](): CNNs in PyTorch
 
+<sup>2</sup>_I highly recommend [3Blue1Brown](https://www.3blue1brown.com/)'s Essence of [Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) and [Calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) series for a refresher on these topics._
