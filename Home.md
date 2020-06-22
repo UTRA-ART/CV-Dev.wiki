@@ -19,17 +19,25 @@ _When installing packages and/or developing for this project, you should always 
 Install the following libraries:
 | Library    | Version | Install Command (via Anaonda)
 |------------|---------|--------------------------------------------------|
-| [NumPy](https://numpy.org/)      | 1.18.0  | `conda install numpy==1.18.0` |
-| [SciPy](https://scipy.org/)      | 1.5.0   | `conda install scipy==1.5.0`  |
+| [NumPy](https://numpy.org/)        | 1.18.0  | `conda install numpy==1.18.0` |
+| [SciPy](https://scipy.org/)        | 1.5.0   | `conda install scipy==1.5.0`  |
 | [Matplotlib](https://opencv.org/)) | 3.2.2   | `conda install -c conda-forge matplotlib==3.2.2` |
-| [OpenCV](https://opencv.org/)     | 4.3.0   | `conda install -c conda-forge opencv==4.3.0` |
-| [PyTorch](https://pytorch.org)    | 1.5     | see [here](https://pytorch.org/get-started/locally/)<sup>1</sup>. |
+| [OpenCV](https://opencv.org/)      | 4.3.0   | `conda install -c conda-forge opencv==4.3.0` |
+| [PyTorch](https://pytorch.org)     | 1.5.0   | see [here](https://pytorch.org/get-started/locally/)<sup>1</sup>. |
 
 <sup>1</sup>_If your system has an [NVidia CUDA Enabled GPU](https://developer.nvidia.com/cuda-gpus#compute), training can be accelerated using CUDA, in which case you should select CUDA v10.1._ 
 
 You can verify your installation by running the following:
 ```
-python -c "import numpy; import scipy print(numpy.__version__); print(scipy.__version__)"
+python -c "import numpy;import scipy;import matplotlib;import cv2;import torch;print('NumPy v' + numpy.__version__);print('SciPy v' + scipy.__version__);print('Matplotlib v' + matplotlib.__version__);print('OpenCV v' + cv2.__version__);print('Pytorch v' + torch.__version__);"
+```
+You should see the following output:
+```
+NumPy v1.18.0
+SciPy v1.5.0
+Matplotlib v3.2.2
+OpenCV v4.3.0
+Pytorch v1.5.0
 ```
 
 ## Guided Tutorials
