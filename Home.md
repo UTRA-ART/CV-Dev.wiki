@@ -16,16 +16,18 @@ conda activate utra-art-cv
 ```
 _When installing packages and/or developing for this project, you should always ensure that your environment is set to_ `utra_art_cv`_, and run the above command if not._
 
-Install the following libraries (make sure you are using the `utra-art-cv` environment):
+Install the following libraries<sup>1</sup> (make sure you are using the `utra-art-cv` environment):
 | Library    | Version | Install Command (via Anaonda)
 |------------|---------|--------------------------------------------------|
 | [NumPy](https://numpy.org/)        | 1.18.5  | `conda install numpy==1.18.5` |
 | [SciPy](https://scipy.org/)        | 1.5.0   | `conda install scipy==1.5.0`  |
 | [Matplotlib](https://opencv.org/) | 3.2.2   | `conda install -c conda-forge matplotlib==3.2.2` |
 | [OpenCV](https://opencv.org/)      | 4.3.0   | `conda install -c conda-forge opencv==4.3.0` |
-| [PyTorch](https://pytorch.org)     | 1.5.1   | see [here](https://pytorch.org/get-started/locally/)<sup>1</sup>. |
+| [PyTorch](https://pytorch.org)     | 1.5.1   | see [here](https://pytorch.org/get-started/locally/)<sup>2</sup>. |
 
-<sup>1</sup>_If your system has an [NVidia CUDA Enabled GPU](https://developer.nvidia.com/cuda-gpus#compute), training can be accelerated using CUDA, in which case you should select CUDA v10.1._ 
+<sup>1</sup>_If you ever need to install different versions of these libraries for other purposes, you can always set up a second environment._
+
+<sup>2</sup>_If your system has an [NVidia CUDA Enabled GPU](https://developer.nvidia.com/cuda-gpus#compute), training can be accelerated using CUDA, in which case you should select CUDA v10.1._ 
 
 You can verify your installation by running the following:
 ```
@@ -43,7 +45,7 @@ Pytorch v1.5.0
 ## Guided Tutorials
 These tutorials are aimed at anyone new to the fields of Computer Vision and/or Machine Learning. We only cover the basics, but if you're interested, we've also provided links where you can learn more.
 
-It is highly recommended that these tutorials are completed in order, and before starting, you should make sure that you are comfortable with basic linear algebra and vector calculus<sup>2</sup>.
+It is highly recommended that these tutorials are completed in order, and before starting, you should make sure that you are comfortable with basic linear algebra and vector calculus<sup>3</sup>.
 
 1. [Machine Learning Theory](https://github.com/UTRA-ART/CV-Dev/blob/master/tutorials/tut1.ipynb): common terminology, and mathematical theory.
 
@@ -53,4 +55,4 @@ It is highly recommended that these tutorials are completed in order, and before
 
 4. [Convolutional Neural Networks](): CNNs in PyTorch
 
-<sup>2</sup>_I highly recommend [3Blue1Brown](https://www.3blue1brown.com/)'s Essence of [Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) and [Calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) series for a refresher on these topics._
+<sup>3</sup>_I highly recommend [3Blue1Brown](https://www.3blue1brown.com/)'s Essence of [Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab) and [Calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr) series for a refresher on these topics._
