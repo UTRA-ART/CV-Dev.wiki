@@ -16,7 +16,7 @@ conda activate utra-art-cv
 ```
 _When installing packages and/or developing for this project, you should always ensure that your environment is set to_ `utra_art_cv`_, and run the above command if not._
 
-Install the following libraries:
+Install the following libraries (make sure you are using the `utra-art-cv` environment):
 | Library    | Version | Install Command (via Anaonda)
 |------------|---------|--------------------------------------------------|
 | [NumPy](https://numpy.org/)        | 1.18.5  | `conda install numpy==1.18.5` |
