@@ -45,7 +45,7 @@ These tutorials are aimed at anyone new to the fields of Computer Vision and/or 
 
 It is highly recommended that these tutorials are completed in order, and before starting, you should make sure that you are comfortable with basic linear algebra and vector calculus<sup>2</sup>.
 
-1. [The Theory of Machine Learning](https://github.com/UTRA-ART/CV-Dev/blob/master/tutorials/tut1.ipynb): common terminology, and mathematical theory.
+1. [Machine Learning Theory](https://github.com/UTRA-ART/CV-Dev/blob/master/tutorials/tut1.ipynb): common terminology, and mathematical theory.
 
 2. [Linear Classifiers](): classification models in PyTorch
 
