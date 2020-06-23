@@ -23,7 +23,7 @@ Install the following libraries:
 | [SciPy](https://scipy.org/)        | 1.5.0   | `conda install scipy==1.5.0`  |
 | [Matplotlib](https://opencv.org/) | 3.2.2   | `conda install -c conda-forge matplotlib==3.2.2` |
 | [OpenCV](https://opencv.org/)      | 4.3.0   | `conda install -c conda-forge opencv==4.3.0` |
-| [PyTorch](https://pytorch.org)     | 1.5.0   | see [here](https://pytorch.org/get-started/locally/)<sup>1</sup>. |
+| [PyTorch](https://pytorch.org)     | 1.5.1   | see [here](https://pytorch.org/get-started/locally/)<sup>1</sup>. |
 
 <sup>1</sup>_If your system has an [NVidia CUDA Enabled GPU](https://developer.nvidia.com/cuda-gpus#compute), training can be accelerated using CUDA, in which case you should select CUDA v10.1._ 
 
