@@ -8,7 +8,7 @@ Install the [Anaconda](https://www.anaconda.com/products/individual) package man
 ```
 conda create --name utra-art-cv
 ```
-_If you are on Windows, you will need to be on an Anaconda shell._
+_If you are on Windows, you will need to be on an [Anaconda shell](https://docs.anaconda.com/anaconda/install/verify-install/#conda)._
 
 Activate the new environment by running
 ```
